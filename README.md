@@ -2,9 +2,9 @@
 
 在浏览器里整理产品截图，按同一个使用场景横向比较，在画布上记录观察和结论。
 
-**[在线体验](https://vinniechenyu.github.io/agent-atlas/)** · [下载源码 ZIP](https://github.com/Vinniechenyu/agent-lens/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE)
+**[在线体验](https://vinniechenyu.github.io/agent-atlas/demo/)** · [下载源码 ZIP](https://github.com/Vinniechenyu/agent-lens/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE)
 
-在线版带有脱敏截图示例。下载版从空图库启动，你可以导入自己的图片，无需账号和 API Key。
+在线体验和下载版均从空图库开始，无需账号或 API Key。在线体验不预置产品列表和动态，导入的图片只保存在当前浏览器中。
 
 ## 从两张截图开始
 
@@ -20,7 +20,7 @@
 
 - 图片存在当前浏览器的 IndexedDB，画布、标注、排序和外观偏好存在 localStorage。没有服务器、用户系统和云端同步。
 - 换设备、迁移目录、切换浏览器或者清除站点数据前，先在「导出」中选择「备份整个工作区」。在新环境中用「恢复备份」读入 JSON。备份可能包含完整截图、文件名和笔记，按私人文件保管。保留一份原图。
-- 恢复会替换当前画布和标注，请先备份当前工作区。只恢复可信的文件。演示站中引用公共图库的画布不能仅靠备份在空图库版中重建。
+- 恢复会替换当前画布和标注，请先备份当前工作区。只恢复可信的文件。个人站的脱敏图库与在线体验分开存储。仅引用个人站示例图的备份不包含这些图片。
 - 如果浏览器限制本地文件的存储权限，可用固定端口在本机运行下方命令。使用同一个地址访问，避免切换存储空间。
 
 ```sh
@@ -47,4 +47,4 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## 许可范围
 
-Agent Lens 的项目代码采用 [MIT 许可证](LICENSE)，版权归 Vinniechenyu 所有。第三方图标的许可及署名见 [Lucide 许可文件](vendor/lucide-LICENSE.txt)。在线演示中的截图和第三方品牌标识不随源码分发，也不在本项目的 MIT 授权范围内。
+Agent Lens 的项目代码采用 [MIT 许可证](LICENSE)，版权归 Vinniechenyu 所有。第三方图标的许可及署名见 [Lucide 许可文件](vendor/lucide-LICENSE.txt)。个人站的脱敏截图和第三方品牌标识不随源码分发，也不在本项目的 MIT 授权范围内。
