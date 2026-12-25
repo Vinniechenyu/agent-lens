@@ -2,7 +2,9 @@
 
 在浏览器里整理产品截图，按同一个使用场景横向比较，在画布上记录观察和结论。
 
-**[试用带示例的在线版](https://vinniechenyu.github.io/agent-atlas/)** · 本仓库默认从空图库启动。演示站的截图和第三方产品图标不在源码包中。
+**[在线体验](https://vinniechenyu.github.io/agent-atlas/)** · [下载源码 ZIP](https://github.com/Vinniechenyu/agent-lens/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE)
+
+在线版带有脱敏截图示例。下载版从空图库启动，你可以导入自己的图片，无需账号和 API Key。
 
 ## 从两张截图开始
 
@@ -45,4 +47,4 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## 许可范围
 
-第三方图标的许可及署名见 [Lucide 许可文件](vendor/lucide-LICENSE.txt)。在线演示中的截图和品牌标识不随代码分发。项目自身的许可将在正式发布前确定。
+Agent Lens 的项目代码采用 [MIT 许可证](LICENSE)，版权归 Vinniechenyu 所有。第三方图标的许可及署名见 [Lucide 许可文件](vendor/lucide-LICENSE.txt)。在线演示中的截图和第三方品牌标识不随源码分发，也不在本项目的 MIT 授权范围内。
