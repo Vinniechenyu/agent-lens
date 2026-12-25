@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Agent Lens · 竞品分析画布</title>
+    <link rel="stylesheet" href="styles/app.css" />
+    <link rel="stylesheet" href="styles/lens.css" />
+  </head>
+  <body>
+    <div id="layout">
+      <aside id="side"></aside>
+      <main id="main">
+        <header id="bar"></header>
+        <div id="view"></div>
+      </main>
+    </div>
+    <div id="drop" hidden>松开以导入截图</div>
+    <div id="snack" role="status" hidden></div>
+    <div id="pop" hidden></div>
+    <dialog id="modal"></dialog>
+    <input id="dirFiles" type="file" multiple webkitdirectory hidden />
+    <input id="imgFiles" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif" hidden />
+    <input id="backupFile" type="file" accept=".json" hidden />
+    <script defer src="vendor/icons.js"></script>
+    <script defer src="src/config.js"></script>
+    <script defer src="src/setup.js"></script>
+    <script defer src="src/profiles.js"></script>
+    <script defer src="src/home.js"></script>
+    <script defer src="src/ordering.js"></script>
+    <script defer src="src/board.js"></script>
+    <script defer src="src/shelf.js"></script>
+    <script defer src="src/detail.js"></script>
+    <script defer src="src/data.js"></script>
+    <script defer src="src/events.js"></script>
+  </body>
+</html>

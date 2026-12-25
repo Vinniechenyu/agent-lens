@@ -1,0 +1,22 @@
+# Keep captures, workspaces, exports and local configuration out of commits.
+*.png
+*.jpeg
+*.jpg
+*.webp
+*.avif
+*.heic
+*.mov
+*.mp4
+*.json
+*.csv
+*.zip
+*.log
+*.sqlite*
+.env*
+.DS_Store
+node_modules/
+private/
+screenshots/
+backups/
+work/
+outputs/
